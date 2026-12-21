@@ -89,7 +89,7 @@
   <p>아래 값만 이 기기에 저장되고, 앱을 삭제하면 함께 지워집니다. 이 가운데 기기 밖으로 나가는 것은 마지막 위치뿐이며, 4항에 적은 대로 예보를 받을 때만 씁니다.</p>
   <table>
     <tr><th>항목</th><th>저장 위치</th><th>내용</th></tr>
-    <tr><td>키보드 설정</td><td>앱 그룹 (앱이 쓰고 키보드가 읽음)</td><td>테마·포인트 키캡·글자 크기·조명·소리·햅틱·레이아웃·입력 옵션·음성 입력을 켰는지</td></tr>
+    <tr><td>키보드 설정</td><td>앱 그룹 (앱이 쓰고 키보드가 읽음)</td><td>테마·포인트 키캡·글자 크기·조명·소리·햅틱·레이아웃·입력 옵션·음성 입력을 켰는지·스킨</td></tr>
     <tr><td>퀵액션</td><td>앱 그룹</td><td>제스처마다 연결한 동작</td></tr>
     <tr><td>단축문장</td><td>앱 그룹</td><td>사용자가 직접 등록한 문구</td></tr>
     <tr><td>스페이스 문구</td><td>앱 그룹</td><td>스페이스바에 새기는 20자 이내 문구</td></tr>
@@ -100,7 +100,7 @@
     <tr><td>날씨 스위치</td><td>앱 자체 저장 공간</td><td>날씨와 애니메이션을 켰는지 여부</td></tr>
   </table>
 
-  <h2>4. 네트워크와 스페이스 날씨</h2>
+  <h2>4. 네트워크</h2>
   <p><strong>스페이스 날씨 (선택, 처음에는 꺼짐).</strong> 스페이스 날씨를 켰을 때만, 앱이 대략적인 위치를 Apple의 날씨 서비스(Apple Weather)로 보내 예보를 받습니다. 이름이나 계정 정보는 함께 보내지 않습니다. 앱 화면에 보이는 Apple Weather 표시도 Apple에서 받습니다.</p>
   <ul>
     <li>위치는 앱을 열어 두었을 때만 확인합니다. 앱을 닫은 동안에는 마지막으로 확인한 위치로 가끔 새 예보를 받습니다.</li>
@@ -108,6 +108,7 @@
     <li>개발자는 위치도 예보도 받지 않습니다. Apple이 받은 정보는 Apple의 개인정보 처리방침에 따라 다뤄집니다.</li>
   </ul>
   <p><strong>음성 모델.</strong> 음성 입력을 켰을 때 iPhone에 한국어 음성 모델이 없으면 Apple에서 받습니다. 음성이나 입력한 글자는 보내지 않습니다.</p>
+  <p><strong>스킨.</strong> 스킨은 모두 무료이고 광고가 없습니다. 스킨 때문에 인터넷에 연결하지 않습니다.</p>
   <p>그 밖에는 인터넷에 연결하지 않습니다.</p>
   <ul>
     <li><strong>키보드는 네트워크 통신 없음.</strong> 키보드는 어디에도 연결하지 않습니다. 음성 입력도 iPhone 안에서만 처리합니다.</li>
@@ -146,11 +147,13 @@
     <h3>What you type</h3>
     <p>Keystrokes go straight into the text field and are never written to a file, log, or setting. The few characters around the cursor that Hangul composition and cursor movement need are held in memory only and dropped right after: when the trackpad gesture ends, at the next edit, or when the keyboard closes. Text replacement and autocorrect look only at the word just typed, in memory, on the device; a word you change back is remembered in memory only, so it is not changed again. There are no suggestions and no word learning.</p>
     <h3>Stored on this device</h3>
-    <p>Keyboard settings, quick-action mapping, your shortcuts, the space-bar caption, the iPhone Duo split-board choice, and whether you have seen the guide. While Space Bar Weather is on, also the last location and the forecast. Deleting the app removes all of it.</p>
+    <p>Keyboard settings, quick-action mapping, your shortcuts, the space-bar caption, the worn skin, the iPhone Duo split-board choice, and whether you have seen the guide. While Space Bar Weather is on, also the last location and the forecast. Deleting the app removes all of it.</p>
     <h3>Space Bar Weather (optional, off by default)</h3>
     <p>Only while you have it on, the app sends an approximate location to Apple's weather service (Apple Weather) to get a forecast, with no name or account. Your location is read only while the app is open; when it is closed, the app now and then uses the last location to get a new forecast. The last location and the forecast stay on this device and are deleted when you turn the weather off. The keyboard only reads the saved forecast. The developer receives neither; Apple handles what it receives under its own privacy policy.</p>
     <h3>Voice Input (optional, off by default)</h3>
     <p>Only on iPhones that have Apple's on-device speech recognition (iOS 26 or later). The microphone is open only while you are using Voice Input in the keyboard. Speech is turned into text on your iPhone; the sound is held in memory only and is never stored or sent. If the Korean speech model is missing, iOS downloads it from Apple when you turn the feature on.</p>
+    <h3>Skins</h3>
+    <p>Skins are free, with no ads. The app does not connect to the internet for skins.</p>
     <h3>Full Access is optional</h3>
     <p>Every core feature works with it off. When on, it is used only for key sound, haptics, Voice Input, and the clipboard, which is read or written only when you draw the copy or paste quick action. The keyboard collects and transmits nothing either way.</p>
     <h3>Permissions</h3>
